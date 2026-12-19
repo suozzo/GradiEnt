@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository contains a suite of Python scripts implementing the GradiEnt methodology, an approach to analyzing continuous phonetic variables using Optimality Theory frameworks. GradiEnt (Gradient + Entropy) aims to bridge the gap between discrete phonological categories and continuous phonetic phenomena by providing a mathematical framework for analyzing continuous variables without discretization. Currently under development as a research project, by Alexandre M. Barroso @ IEL/UNICAMP, 2024-2025.
+This repository contains a suite of Python scripts implementing the GradiEnt methodology, an approach to analyzing continuous phonetic variables using Optimality Theory frameworks. GradiEnt (Gradient + Entropy) aims to bridge the gap between discrete phonological categories and continuous phonetic phenomena by providing a mathematical framework for analyzing continuous variables without discretization. Currently under development as a research project, by Haim Abramo de M. B. Suozzo @ IEL/UNICAMP, 2024-2025.
 
 ### Theoretical Foundations
 
@@ -107,7 +107,7 @@ Where $p$ is the empirical distribution and $q$ is the MaxEnt distribution deriv
 ### Quick Start
 1. Clone the repository:
 ```bash
-git clone https://github.com/alexandre-barroso/GradiEnt.git
+git clone https://github.com/suozzo/GradiEnt.git
 cd GradiEnt
 ```
 
@@ -206,7 +206,7 @@ The suite includes an optimization framework that can automatically determine op
 - Supports both manual parameter configuration and automated optimization
 - Provides detailed progress feedback during analysis
 
-  GradiEnt is an academic project developed at the State University of Campinas (UNICAMP), Institute of Language Studies (IEL), by Alexandre Menezes Barroso.
+  GradiEnt is an academic project developed at the State University of Campinas (UNICAMP), Institute of Language Studies (IEL), by Haim Abramo de M. B. Suozzo.
 
 ## License
 
